@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>광고없는 브라우저 설치 안내</title>
+<style>
+  :root { --blue:#1E6FD9; --red:#C62828; --green:#2E7D32; --bg:#F3F4F7; --ink:#1F2933; --muted:#5F6B7A; }
+  * { box-sizing:border-box; }
+  body { margin:0; font-family:-apple-system, "Apple SD Gothic Neo", "Malgun Gothic", "Noto Sans KR", sans-serif;
+         background:var(--bg); color:var(--ink); font-size:17px; line-height:1.6; }
+  header { background:var(--blue); color:#fff; padding:28px 20px 22px; text-align:center; }
+  header h1 { margin:6px 0 4px; font-size:28px; }
+  header p { margin:0; opacity:.92; font-size:15px; }
+  .logo { width:64px; height:64px; }
+  main { max-width:620px; margin:0 auto; padding:16px; }
+  .card { background:#fff; border-radius:14px; padding:18px 18px 14px; margin:14px 0; box-shadow:0 1px 3px rgba(0,0,0,.08); }
+  .warn { border-left:6px solid var(--red); background:#FFF5F5; }
+  .warn b { color:var(--red); }
+  h2 { font-size:20px; margin:0 0 10px; display:flex; align-items:center; gap:10px; }
+  .num { flex:none; width:32px; height:32px; border-radius:50%; background:var(--blue); color:#fff;
+         display:inline-flex; align-items:center; justify-content:center; font-size:17px; }
+  .num.red { background:var(--red); }
+  ol, ul { padding-left:22px; margin:6px 0; }
+  li { margin:6px 0; }
+  .path { background:#EEF3FD; border-radius:8px; padding:8px 10px; font-weight:600; margin:8px 0; }
+  .btn { display:block; text-align:center; background:var(--green); color:#fff; text-decoration:none;
+         font-size:20px; font-weight:700; padding:16px; border-radius:12px; margin:12px 0 6px; }
+  .small { font-size:14px; color:var(--muted); }
+  .feat li { margin:8px 0; }
+  details { background:#fff; border-radius:12px; padding:12px 16px; margin:10px 0; box-shadow:0 1px 3px rgba(0,0,0,.06); }
+  summary { font-weight:700; cursor:pointer; }
+  .qr { text-align:center; }
+  .qr img { width:200px; height:200px; image-rendering:pixelated; }
+  footer { text-align:center; color:var(--muted); font-size:13px; padding:20px; }
+</style>
+</head>
+<body>
+
+<header>
+  <svg class="logo" viewBox="0 0 108 108" aria-hidden="true">
+    <rect x="6" y="6" width="96" height="96" rx="26" fill="#fff" fill-opacity=".18"/>
+    <path fill="#fff" d="M54,26 L76,34 L76,52 C76,66 66,77 54,82 C42,77 32,66 32,52 L32,34 Z"/>
+    <path fill="#1E6FD9" d="M49,62 L40,53 L44,49 L49,54 L64,39 L68,43 Z"/>
+  </svg>
+  <h1>광고없는 브라우저</h1>
+  <p>인터넷 주소를 열면 광고를 막아서 편하게 보여 주는 앱</p>
+</header>
+
+<main>
+
+  <div class="card">
+    <b>이런 앱이에요</b>
+    <ul class="feat">
+      <li>🛡 사이트의 <b>광고·팝업·광고 페이지 이동</b>을 막아 줘요.</li>
+      <li>📌 한 번 연 사이트는 <b>계속 기억</b>해요. 다음부터 그 사이트는 항상 광고 없이, <b>마지막에 보던 페이지부터</b> 열려요.</li>
+      <li>✋ 그래도 남은 광고는 <b>손가락으로 눌러 지우면</b> 그 사이트에서 계속 안 보여요.</li>
+      <li>📺 드라마 사이트에서 <b>전체회차보기</b>를 켜면 한 회가 끝날 때 <b>다음 회차를 자동으로</b> 틀어 줘요.</li>
+    </ul>
+    <p class="small">회원 가입이나 개인정보가 필요 없어요. 본 사이트 기록은 폰 안에만 저장돼요. (광고 차단 목록을 받을 때만 인터넷을 써요)</p>
+  </div>
+
+  <div class="card warn">
+    <b>⚠️ 먼저 읽어 주세요</b><br>
+    이 앱은 지인끼리 쓰려고 직접 만든 앱이라 플레이 스토어에 없어요. 그래서 설치할 때 폰의 보호 기능을 <b>잠깐</b> 꺼야 할 수 있어요.<br><br>
+    <b>이 페이지는 제가 직접 QR이나 링크를 보내 준 경우에만 사용하세요.</b>
+    모르는 사람이 "앱을 설치하라"며 보낸 링크는 절대 누르지 마세요.
+  </div>
+
+  <div class="card">
+    <h2><span class="num">1</span>앱 파일 받기</h2>
+    <a class="btn" href="AdFreeBrowser.apk" download>📥 광고없는 브라우저 다운로드</a>
+    <p class="small" style="text-align:center">최신 버전 1.0 · 약 1.2MB · 안드로이드 8.0 이상 (아이폰은 안 돼요)</p>
+    <ul>
+      <li>"<b>이 파일은 위험할 수 있습니다</b>"라고 나오면 <b>그래도 다운로드</b>를 눌러요. 앱 파일이면 항상 나오는 안내예요.</li>
+    </ul>
+  </div>
+
+  <div class="card">
+    <h2><span class="num">2</span>보호 기능 잠깐 끄기 (삼성폰)</h2>
+    <p>삼성폰은 이걸 안 끄면 설치 버튼이 막혀요.</p>
+    <div class="path">설정 → 보안 및 개인정보 보호 → 보안 위험 자동 차단 → 끄기</div>
+    <p class="small">설치하다가 "<b>기기 보호를 위해 앱 차단됨</b>"이 나오면 Play 프로텍트도 잠깐 꺼요:<br>
+      Play 스토어 → 오른쪽 위 내 사진 → Play 프로텍트 → 오른쪽 위 ⚙ → "Play 프로텍트로 앱 검사" 끄기</p>
+  </div>
+
+  <div class="card">
+    <h2><span class="num">3</span>설치하기</h2>
+    <ol>
+      <li>다운로드 완료 알림을 누르거나, <b>내 파일 → 다운로드</b>에서 <b>AdFreeBrowser.apk</b>를 눌러요.</li>
+      <li>"<b>출처를 알 수 없는 앱</b>"이 나오면 <b>설정</b> → <b>이 출처 허용</b> 켜기 → 뒤로 가기</li>
+      <li><b>설치</b>를 눌러요. 다 되면 <b>열기</b>.</li>
+    </ol>
+  </div>
+
+  <div class="card warn">
+    <h2><span class="num red">4</span>꼭! 다시 켜기</h2>
+    <p>설치가 끝나면 <b>2번에서 끈 것을 바로 다시 켜 주세요.</b> 꺼 둔 채로 두면 진짜 나쁜 앱도 막아주지 못해요.</p>
+    <ul>
+      <li>보안 위험 자동 차단 → <b>켜기</b></li>
+      <li>Play 프로텍트로 앱 검사를 껐다면 → <b>켜기</b></li>
+      <li>3번에서 켠 "이 출처 허용" → <b>끄기</b><br>
+        <span class="small">설정 → 애플리케이션 → 오른쪽 위 ⋮ → 특별한 접근 → 출처를 알 수 없는 앱 설치</span></li>
+    </ul>
+  </div>
+
+  <div class="card">
+    <h2><span class="num">5</span>사용하기</h2>
+    <ol>
+      <li><b>사이트 열기:</b> 위쪽 주소창에 주소를 넣거나, 카톡·문자에서 링크를 <b>길게 눌러 → 공유 → 광고없는 브라우저</b>로 보내요.</li>
+      <li>한 번 연 사이트는 왼쪽 위 <b>⌂</b>를 누르면 나오는 목록에 남아요. 누르면 마지막에 보던 페이지부터 열려요.<br>
+        <span class="small">목록에서 길게 누르면 <b>홈 화면에 바로가기</b>도 만들 수 있어요.</span></li>
+      <li><b>(추천) 기본 브라우저로 지정:</b> ⌂ 화면의 <b>기본 브라우저로 지정</b> 버튼.<br>
+        <span class="small">그러면 카톡·문자에서 링크를 눌러도 기억한 사이트는 바로 광고 없이 열려요. 처음 보는 사이트는 어디서 열지 물어봐요.</span></li>
+      <li><b>남은 광고 지우기:</b> 오른쪽 위 <b>⋮ → 광고 직접 지우기</b> → 광고를 누르고 → <b>숨기기</b>.<br>
+        <span class="small">빨간 상자가 광고보다 작으면 <b>넓히기</b>를 눌러요.</span></li>
+      <li><b>드라마 연속 보기:</b> 회차 보는 화면에서 <b>⋮ → 전체회차보기</b> → 시작 회차 고르고 <b>시작</b>.<br>
+        <span class="small">파란 막대의 ◀ ▶ 로 회차 이동, ■ 로 멈춤.</span></li>
+    </ol>
+  </div>
+
+  <details>
+    <summary>사이트가 이상하게 보이거나 안 눌려요</summary>
+    <p>광고를 막다가 사이트 기능까지 막힌 경우예요. 위쪽 <b>🛡 숫자</b>를 누르고 <b>이 사이트 차단 끄기</b>를 눌러요. 다시 켜려면 같은 곳에서 켜면 돼요.</p>
+  </details>
+  <details>
+    <summary>잘못 지운 광고(지우면 안 되는 부분)를 되돌리고 싶어요</summary>
+    <p>그 사이트에서 <b>⋮ → 직접 지운 광고 초기화</b>를 눌러요. 그 사이트에서 직접 지운 것만 지워지고, 원래 막던 광고는 그대로 막혀요.</p>
+  </details>
+  <details>
+    <summary>카톡에서 링크를 누르면 카톡 안에서 열려요</summary>
+    <p>카톡은 링크를 자기 안의 브라우저로 열어요. 링크를 <b>길게 눌러 공유 → 광고없는 브라우저</b>로 보내거나, 카톡 화면 메뉴의 <b>다른 브라우저로 열기</b>를 눌러요.</p>
+  </details>
+  <details>
+    <summary>전체회차보기에서 다음 회차가 자동으로 재생이 안 돼요</summary>
+    <p>사이트 플레이어에 따라 자동 재생이 막힐 수 있어요. 그때는 <b>재생 버튼만 직접 누르면</b> 그 회가 끝날 때 다음 회차로는 자동으로 넘어가요.</p>
+  </details>
+  <details>
+    <summary>유튜브 광고도 막아지나요?</summary>
+    <p>유튜브 영상 중간 광고는 막지 못할 수 있어요. 일반 사이트의 배너·팝업 광고를 막는 앱이에요.</p>
+  </details>
+  <details>
+    <summary>"앱이 설치되지 않음"이 나와요</summary>
+    <p>예전에 받은 광고없는 브라우저가 있으면 그 앱을 <b>삭제</b>한 다음 다시 설치해 보세요. (기억한 사이트 목록은 지워져요)</p>
+  </details>
+  <details>
+    <summary>새 버전이 나오면요?</summary>
+    <p>이 페이지에서 똑같이 다운로드해서 설치하면 돼요. 기억한 사이트와 직접 지운 광고는 그대로 남아요. (2~4번 과정은 똑같이 해야 해요)</p>
+  </details>
+
+  <div class="card qr">
+    <p style="margin-top:0"><b>다른 사람에게 이 페이지 알려주기</b></p>
+    <img src="qr.png" alt="이 페이지 QR 코드">
+    <p class="small">휴대폰 카메라로 찍으면 이 페이지가 열려요</p>
+  </div>
+
+</main>
+
+<footer>광고없는 브라우저 · 지인 배포용</footer>
+</body>
+</html>
